@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*";
+
+/* Darker / lighter primary shades so text and buttons pass WCAG AA contrast (ADR 0001). */
+:root {
+  --ui-primary: var(--ui-color-primary-700);
+}
+.dark {
+  --ui-primary: var(--ui-color-primary-300);
+}
