@@ -9,9 +9,9 @@ description: Faire un don à ANA, adhérer, devenir bénévole ou partenaire.
 
 Vos dons financent les besoins de Hanna, les Ateliers à l'hôpital et le prêt d'équipement. Le paiement se fait en toute sécurité sur HelloAsso, qui vous envoie un reçu.
 
-[Faire un don sur HelloAsso (nouvel onglet)](https://www.helloasso.com/associations/association-pour-une-nouvelle-autonomie/formulaires/2){target="_blank"}
+[Faire un don sur HelloAsso](https://www.helloasso.com/associations/association-pour-une-nouvelle-autonomie/formulaires/2){target="_blank"}
 
-Retrouvez toutes nos campagnes et l'adhésion sur [la page HelloAsso d'ANA (nouvel onglet)](https://www.helloasso.com/associations/association-pour-une-nouvelle-autonomie){target="_blank"}.
+Retrouvez toutes nos campagnes et l'adhésion sur [la page HelloAsso d'ANA](https://www.helloasso.com/associations/association-pour-une-nouvelle-autonomie){target="_blank"}.
 
 ## Devenir bénévole
 

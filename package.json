@@ -3,12 +3,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "postinstall": "nuxt prepare && node scripts/copy-tarteaucitron.mjs",
-    "dev": "nuxt dev",
+    "postinstall": "nuxt prepare",
+    "dev": "nuxt dev --port 4002",
     "generate": "nuxt generate",
     "preview": "node scripts/serve-static.mjs",
     "typecheck": "nuxt typecheck",
-    "test": "NUXT_PUBLIC_LIGHTWIDGET_ID=test-widget nuxt generate && playwright test"
+    "test": "INSTAGRAM_FEED_URL=file://$PWD/tests/fixtures/instagram/feed.json nuxt generate && playwright test"
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.156",
@@ -16,12 +16,12 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.0",
     "nuxt": "^4.6.4",
-    "tailwindcss": "^4.3.5",
-    "tarteaucitronjs": "^1.37.0"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
     "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.5",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
   }

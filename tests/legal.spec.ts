@@ -11,11 +11,11 @@ test('mentions légales identify the publisher, the directeur de publication and
   await expect(main).toContainText('GitHub Inc.')
 })
 
-test('the accessibility statement declares partial compliance and lists the Instagram feed', async ({ page }) => {
+test('the accessibility statement declares partial compliance pending a full audit', async ({ page }) => {
   await page.goto('accessibilite')
   const main = page.locator('main')
   await expect(main).toContainText('partiellement conforme')
-  await expect(main).toContainText('fil d\'actualités Instagram')
+  await expect(main).toContainText('sans audit externe')
 })
 
 test('every page links to the mentions légales and the accessibility statement', async ({ page }) => {

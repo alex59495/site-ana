@@ -3,6 +3,9 @@ name: Test and deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # Daily rebuild so the Actualités page picks up new Instagram posts (ADR 0003).
+  schedule:
+    - cron: '0 5 * * *'
   workflow_dispatch:
 
 permissions:
@@ -43,8 +46,8 @@ jobs:
       - run: npm ci
       - run: npm run generate
         env:
-          # Repository variable (Settings → Secrets and variables → Actions → Variables).
-          NUXT_PUBLIC_LIGHTWIDGET_ID: ${{ vars.LIGHTWIDGET_ID }}
+          # Behold JSON feed URL, a repository secret (Settings → Secrets and variables → Actions → Secrets).
+          INSTAGRAM_FEED_URL: ${{ secrets.INSTAGRAM_FEED_URL }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .output/public

@@ -7,12 +7,12 @@ export default defineNuxtConfig({
     baseURL: '/ana-site/',
     head: {
       htmlAttrs: { lang: 'fr' },
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/ana-site/logo.svg' }],
+      link: [
+        { rel: 'icon', type: 'image/png', href: '/ana-site/favicon.png' },
+        { rel: 'apple-touch-icon', href: '/ana-site/apple-touch-icon.png' },
+      ],
+      meta: [{ name: 'theme-color', content: '#f5f2de' }],
     },
-  },
-  runtimeConfig: {
-    // Set NUXT_PUBLIC_LIGHTWIDGET_ID at generate time; empty hides the Instagram feed.
-    public: { lightwidgetId: '' },
   },
   content: {
     experimental: { sqliteConnector: 'native' },

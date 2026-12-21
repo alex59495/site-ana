@@ -10,7 +10,6 @@ export const site = {
 }
 
 export const navigation = [
-  { label: 'L\'association', to: '/association' },
   { label: 'Nos actions', to: '/actions' },
   { label: 'Actualités', to: '/actualites' },
   { label: 'Nous soutenir', to: '/nous-soutenir' },

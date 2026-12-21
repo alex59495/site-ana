@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import logoEmblem from '~/assets/images/logo-emblem.png'
 import { navigation, site } from '~/site'
 </script>
 
@@ -10,7 +11,7 @@ import { navigation, site } from '~/site'
 
   <UHeader to="/">
     <template #title>
-      <img src="/logo.svg" alt="" class="size-10">
+      <img :src="logoEmblem" alt="" width="48" height="48" class="size-12 rounded-full bg-cream-50 p-0.5">
       <span class="text-lg font-bold">{{ site.name }}</span>
       <span class="sr-only"> — {{ site.fullName }}, accueil</span>
     </template>
@@ -36,7 +37,6 @@ import { navigation, site } from '~/site'
     <nav aria-label="Liens de pied de page" class="flex flex-wrap gap-x-4 gap-y-2 text-sm">
       <ULink to="/mentions-legales">Mentions légales</ULink>
       <ULink to="/accessibilite">Accessibilité : partiellement conforme</ULink>
-      <a href="#tarteaucitron" class="text-muted hover:text-default">Gestion des cookies</a>
     </nav>
 
     <template #right>

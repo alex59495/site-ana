@@ -1,0 +1,28 @@
+{
+  "username": "asso.ana59",
+  "posts": [
+    {
+      "id": "1001",
+      "timestamp": "2026-12-12T10:30:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST1001/",
+      "mediaType": "IMAGE",
+      "prunedCaption": "Atelier coiffure à l'Hôpital Maritime de Zuydcoote : merci à toutes et à tous !",
+      "altText": "Une patiente se fait coiffer par une bénévole d'ANA",
+      "sizes": { "medium": { "mediaUrl": "post-1.jpg", "width": 224, "height": 224 } }
+    },
+    {
+      "id": "1002",
+      "timestamp": "2026-11-03T18:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST1002/",
+      "mediaType": "VIDEO",
+      "prunedCaption": "Une publication sans texte alternatif.",
+      "sizes": { "medium": { "mediaUrl": "post-2.jpg", "width": 160, "height": 160 } }
+    },
+    {
+      "id": "1003",
+      "timestamp": "2026-10-01T08:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST1003/",
+      "mediaType": "VIDEO"
+    }
+  ]
+}

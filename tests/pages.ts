@@ -1,7 +1,6 @@
 // Every route of the site, with the title each page must have.
 export const pages = [
   { path: '', title: /Association pour une Nouvelle Autonomie/ },
-  { path: 'association', title: /L'association/ },
   { path: 'actions', title: /Nos actions/ },
   { path: 'actualites', title: /Actualités/ },
   { path: 'nous-soutenir', title: /Nous soutenir/ },

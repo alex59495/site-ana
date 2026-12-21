@@ -3,10 +3,68 @@
 
 @source "../../../content/**/*";
 
-/* Darker / lighter primary shades so text and buttons pass WCAG AA contrast (ADR 0001). */
+@theme static {
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+
+  --color-magenta-50: #fff2fe;
+  --color-magenta-100: #ffe3fc;
+  --color-magenta-200: #ffc4fb;
+  --color-magenta-300: #ffa0fb;
+  --color-magenta-400: #ff1cff;
+  --color-magenta-500: #f21df2;
+  --color-magenta-600: #c21dc2;
+  --color-magenta-700: #991b99;
+  --color-magenta-800: #761876;
+  --color-magenta-900: #591459;
+  --color-magenta-950: #3a0f39;
+
+  --color-turquoise-50: #ddfffe;
+  --color-turquoise-100: #a9fffe;
+  --color-turquoise-200: #7cf1f0;
+  --color-turquoise-300: #53dfdf;
+  --color-turquoise-400: #00cece;
+  --color-turquoise-500: #18adad;
+  --color-turquoise-600: #208b8b;
+  --color-turquoise-700: #216d6d;
+  --color-turquoise-800: #1f5454;
+  --color-turquoise-900: #1b3f3e;
+  --color-turquoise-950: #162828;
+
+  --color-cream-50: #f5f2de;
+  --color-cream-100: #ebe8da;
+  --color-cream-200: #dad8c9;
+  --color-cream-300: #bfbeb5;
+  --color-cream-400: #9a9990;
+  --color-cream-500: #66655d;
+  --color-cream-600: #54534b;
+  --color-cream-700: #3e3d36;
+  --color-cream-800: #2a2922;
+  --color-cream-900: #191812;
+  --color-cream-950: #0c0b06;
+}
+
 :root {
   --ui-primary: var(--ui-color-primary-700);
+  --ui-secondary: var(--ui-color-secondary-700);
+  --ui-info: var(--ui-color-info-700);
+  /* The page sits on the logo's cream instead of white. */
+  --ui-bg: var(--ui-color-neutral-50);
+  --ui-bg-muted: var(--ui-color-neutral-100);
+  --ui-bg-elevated: var(--ui-color-neutral-100);
 }
 .dark {
   --ui-primary: var(--ui-color-primary-300);
+  --ui-secondary: var(--ui-color-secondary-300);
+  --ui-info: var(--ui-color-info-300);
+  /* Restate Nuxt UI's dark backgrounds: the :root overrides above come later with equal specificity. */
+  --ui-bg: var(--ui-color-neutral-900);
+  --ui-bg-muted: var(--ui-color-neutral-800);
+  --ui-bg-elevated: var(--ui-color-neutral-800);
+}
+
+/* Headings echo the logo's serif lettering. */
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+  }
 }

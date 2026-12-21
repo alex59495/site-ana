@@ -22,8 +22,8 @@ GitHub Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 9410
 
 ## Données personnelles et cookies
 
-Ce site ne collecte aucune donnée personnelle par lui-même : il n'a ni formulaire ni outil de mesure d'audience.
+Ce site ne collecte aucune donnée personnelle : il n'a ni formulaire, ni outil de mesure d'audience, ni cookie.
 
-Le fil d'actualités Instagram est fourni par un service tiers (LightWidget, qui affiche des contenus d'Instagram). Il n'est chargé qu'avec votre accord, donné via le bandeau de gestion des cookies. Vous pouvez modifier votre choix à tout moment avec le lien « Gestion des cookies » en bas de chaque page.
+Les publications Instagram de la page Actualités sont copiées sur ce site chaque jour : votre navigateur ne se connecte ni à Instagram ni à un autre service tiers tant que vous ne suivez pas un lien vers eux.
 
 Les photos de personnes publiées sur ce site le sont avec leur accord. Pour toute demande de retrait, écrivez à [asso.ana59@gmail.com](mailto:asso.ana59@gmail.com).
