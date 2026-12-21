@@ -21,7 +21,7 @@ for (const { path } of pages) {
     ])
     const internal = [...new Set(urls)].filter(u => u.startsWith('http://localhost:4173/')).map(u => u.split('#')[0])
     for (const url of new Set(internal)) {
-      expect(url, 'internal URL stays under the GitHub Pages base path').toContain('/ana-site/')
+      expect(url, 'internal URL stays under the GitHub Pages base path').toContain('/site-ana/')
       expect((await request.get(url)).status(), url).toBe(200)
     }
   })

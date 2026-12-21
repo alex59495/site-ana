@@ -21,6 +21,6 @@ test('the accessibility statement declares partial compliance pending a full aud
 test('every page links to the mentions légales and the accessibility statement', async ({ page }) => {
   await page.goto('contact')
   const footer = page.getByRole('navigation', { name: 'Liens de pied de page' })
-  await expect(footer.getByRole('link', { name: 'Mentions légales' })).toHaveAttribute('href', '/ana-site/mentions-legales')
-  await expect(footer.getByRole('link', { name: /Accessibilité : partiellement conforme/ })).toHaveAttribute('href', '/ana-site/accessibilite')
+  await expect(footer.getByRole('link', { name: 'Mentions légales' })).toHaveAttribute('href', '/site-ana/mentions-legales')
+  await expect(footer.getByRole('link', { name: /Accessibilité : partiellement conforme/ })).toHaveAttribute('href', '/site-ana/accessibilite')
 })

@@ -10,7 +10,7 @@ test('Actualités lists the feed posts with their images served by the site', as
 
   const first = posts.first()
   await expect(first.getByRole('img', { name: 'Une patiente se fait coiffer par une bénévole d\'ANA' }))
-    .toHaveAttribute('src', '/ana-site/instagram/1001.jpg')
+    .toHaveAttribute('src', '/site-ana/instagram/1001.jpg')
   await expect(first).toContainText('Atelier coiffure à l\'Hôpital Maritime de Zuydcoote')
   await expect(first.getByRole('link', { name: 'Voir la publication du 12 décembre 2026 sur Instagram' }))
     .toHaveAttribute('href', 'https://www.instagram.com/p/TEST1001/')

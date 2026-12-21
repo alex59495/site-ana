@@ -1,10 +1,10 @@
-// Serves the generated site under /ana-site/, exactly as GitHub Pages does.
+// Serves the generated site under /site-ana/, exactly as GitHub Pages does.
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
 import { extname, join, normalize } from 'node:path'
 
 const root = '.output/public'
-const base = '/ana-site/'
+const base = '/site-ana/'
 const port = Number(process.env.PORT ?? 4173)
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2' }
 
